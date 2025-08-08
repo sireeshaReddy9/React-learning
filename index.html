@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+
+    <h1>gyuukg</h1>
+    <div id="root">HIIIIIIII</div>
+    <!-- React -->
+<script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+
+<!-- ReactDOM -->
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+<script>
+
+const parent=React.createElement("div",{id:"parent"},
+    React.createElement("div",{id:"child"},
+        [React.createElement("h1",{},"T am h1 tag"),
+            React.createElement("h2",{},"T am h2 tag")
+        ]
+    )
+)
+
+
+
+         const heading=React.createElement("h1",{},"hi i am there!")
+         let root=ReactDOM.createRoot(document.getElementById("root"));
+         root.render(parent);
+
+
+</script>
+</body>
+</html>
